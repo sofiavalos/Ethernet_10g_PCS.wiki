@@ -18,7 +18,7 @@
   <img width="1500" alt="modulo_completo_compuesto" src="https://github.com/sofiavalos/Ethernet_10g_PCS/assets/108819650/97d15eee-0c2a-428d-9fd4-5cc2b7f59bd5">
 </p>
 
-## Parámetros
+#### Parámetros
 Corresponden al ancho de buses.
 - data_width
 - ctrl_width
@@ -44,7 +44,7 @@ Controlan el desplazamiento de bits.
 Contador de 125 microsegundos.
 - count_125us
 
-## Inputs/Outputs
+#### Inputs/Outputs
 Inputs
 - tx_clk
 - tx_rst
@@ -273,9 +273,7 @@ Outputs
 
 ### eth_phy_10g_rx_watchdog
 <p align="center">
-  <img width="300" alt="rx_watchdog" src="https://github.com/sofiavalos/E
-
-thernet_10g_PCS/assets/108819650/1133fe5c-cbeb-4630-be66-aceaef7fd39c">
+  <img width="300" alt="rx_watchdog" src="https://github.com/sofiavalos/Ethernet_10g_PCS/assets/108819650/1133fe5c-cbeb-4630-be66-aceaef7fd39c">
 </p>
 
 #### Parámetros
