@@ -59,5 +59,5 @@ Outputs
 
 
 ### Módulos internos
-- eth_phy_10g_rx
+- [eth_phy_10g_rx](https://github.com/sofiavalos/Ethernet_10g_PCS/wiki/eth_phy_10g_rx)
 - eth_phy_10g_tx
