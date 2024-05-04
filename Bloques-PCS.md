@@ -1,6 +1,6 @@
 ## Bloques PCS 10GBASE
 
-## Tabla de Contenidos
+### Tabla de Contenidos
 1. [Módulo completo](#módulo-completo)
    - [Parámetros](#parámetros)
    - [Inputs/Outputs](#inputsoutputs)
