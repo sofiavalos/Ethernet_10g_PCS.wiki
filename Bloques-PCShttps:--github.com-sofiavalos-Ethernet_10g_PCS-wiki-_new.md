@@ -1,6 +1,6 @@
 ## Bloques PCS 10GBASE
 
-### Tabla de Contenidos
+### Tabla de Contenidos:
 1. [Módulo completo](#módulo-completo)
 2. [eth_phy_10g_rx](#eth_phy_10g_rx)
 3. [xgmii_baser_dec_64](#xgmii_baser_dec_64)
